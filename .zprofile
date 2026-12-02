@@ -11,3 +11,6 @@ export EDITOR="${EDITOR:-nano}"
 export VISUAL="${VISUAL:-$EDITOR}"
 export PAGER="${PAGER:-less}"
 export LANG="${LANG:-en_US.UTF-8}"
+
+# Antigravity CLI (agy)
+export PATH="$HOME/.local/bin:$PATH"

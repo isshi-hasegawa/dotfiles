@@ -19,3 +19,6 @@ for autosuggestions_file in \
   fi
 done
 unset autosuggestions_file
+
+# Antigravity CLI (agy)
+export PATH="$HOME/.local/bin:$PATH"

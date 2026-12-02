@@ -10,3 +10,6 @@ case ":$PATH:" in
   *":$PNPM_HOME:"*) ;;
   *) export PATH="$PNPM_HOME:$PATH" ;;
 esac
+
+# Antigravity CLI (agy)
+export PATH="$HOME/.local/bin:$PATH"
